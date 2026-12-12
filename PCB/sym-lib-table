@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Hall Effect Sensor")(type "KiCad")(uri "${KIPRJMOD}/Hall Effect Sensor.kicad_sym")(options "")(descr ""))
+  (lib (name "Sensor_Hall Effect")(type "KiCad")(uri "${KIPRJMOD}/Sensor_Hall Effect.kicad_sym")(options "")(descr ""))
+)
